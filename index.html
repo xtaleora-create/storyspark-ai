@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StorySpark AI — Kids Story Video Pack Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>✨ StorySpark AI</h1>
+      <p class="tagline">One line in — a complete kids story video pack out.<br>
+      <span class="ur">Ek line likho, poori story ki tayyari mil jayegi.</span></p>
+    </header>
+
+    <section class="card">
+      <label for="idea">Your story idea / <span class="ur">Apni kahani ki ek line</span></label>
+      <input id="idea" type="text" placeholder="e.g. Ek chhota haathi jo udna chahta hai" maxlength="120">
+
+      <div class="row">
+        <div>
+          <label for="age">Age / Umar</label>
+          <select id="age">
+            <option value="3-5">3–5 years</option>
+            <option value="6-8" selected>6–8 years</option>
+            <option value="9-12">9–12 years</option>
+          </select>
+        </div>
+        <div>
+          <label for="theme">Theme</label>
+          <select id="theme">
+            <option value="moral">Moral / Sabak</option>
+            <option value="adventure" selected>Adventure</option>
+            <option value="funny">Funny / Hansi</option>
+            <option value="friendship">Friendship / Dosti</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="generate">🎬 Generate My Story Pack</button>
+      <p id="error" class="error" hidden>Please pehle ek line likho — write one line about your story hero.</p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <h2>Your Story Pack</h2>
+      <div id="pack"></div>
+      <div class="row">
+        <button id="copy">📋 Copy Whole Pack</button>
+        <button id="again" class="secondary">🔄 New Variation</button>
+      </div>
+      <p id="copied" class="ok" hidden>Copied! Ab YouTube description mein paste kar do. ✅</p>
+    </section>
+
+    <footer><small>StorySpark AI — free, no login, works offline. Built for small creators.</small></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
